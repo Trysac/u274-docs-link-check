@@ -1,7 +1,6 @@
 # docs-link-check
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-docs-link-check)](https://pypi.org/project/trysac-docs-link-check/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-docs-link-check)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Check links in Markdown documentation: relative files with exact case, heading anchors with GitHub slugs, root escapes, and external URLs through an injected HTTP checker with caching
 
@@ -14,10 +13,12 @@ files and anchors offline with exact case and checks external URLs through a por
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-docs-link-check
+pip install "git+https://github.com/Trysac/u274-docs-link-check"
 # or
-uv add trysac-docs-link-check
+uv add "git+https://github.com/Trysac/u274-docs-link-check"
 ```
 
 Requires Python 3.10 or newer. No runtime dependencies.
