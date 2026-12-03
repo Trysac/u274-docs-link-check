@@ -12,5 +12,6 @@
 
 ## Optional
 
+- [Agent skill](skill/docs-link-check/SKILL.md): SKILL.md with rules and an offline link checker script
 - [Stack](docs/STACK.md): tools used and discarded
 - [Changelog](CHANGELOG.md): release history

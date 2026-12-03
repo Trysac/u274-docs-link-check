@@ -59,6 +59,10 @@ Each problem is printed as `file:line:column: code target`. Exit codes: `0` when
 `1` when any problem is found (`--strict` also counts `unreachable`), and `2` for a usage error or an
 invalid root directory.
 
+## Agent skill
+
+The folder [`skill/docs-link-check/`](skill/docs-link-check/SKILL.md) packages the offline checks as an Agent Skill (`SKILL.md`) for Claude Code, Codex and Cursor. Copy it into your agent's skills directory. It runs on its own: `scripts/check_links.py` is a standalone, standard-library copy of the checker, so nothing needs to be installed. It checks internal links, images and anchors only; external URLs are listed for manual review and are never requested.
+
 ## Documentation
 
 - [Architecture](docs/ARCHITECTURE.md) and [decisions](docs/decisions/)
